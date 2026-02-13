@@ -1,0 +1,57 @@
+# Built application files
+*.apk
+*.aab
+*.ap_
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+/build/
+/app/build/
+
+# Local configuration files (sdk.dir, local.properties)
+/local.properties
+/.idea/workspace.xml
+/.idea/libraries/
+/.idea/modules.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+
+# Keystore files
+*.jks
+*.keystore
+
+# Gradle files
+.gradle/
+/captures/
+.DS_Store
+/app/src/main/res/drawable/
+
+# Caches
+*.pyc
+*.pyo
+*.rbc
+*.sass-cache
+/lib/bundler/man/
+
+# Mac
+.DS_Store
+.Trashes
+.Spotlight-V100
+.AppleDouble
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Android Studio misc
+.idea/caches/
+.idea/gradle.xml
+.idea/misc.xml
+.idea/runConfigurations.xml
+.idea/vcs.xml
